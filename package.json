@@ -1,0 +1,26 @@
+{
+  "name": "sgx-chat",
+  "version": "1.0.0",
+  "description": "",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:widget": "vite build --mode widget"
+  },
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@matrix-org/matrix-sdk-crypto-wasm": "^18.0.0",
+    "matrix-js-sdk": "^41.3.0-rc.0"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^7.0.0",
+    "esbuild": "^0.27.7",
+    "svelte": "^5.55.1",
+    "typescript": "^6.0.2",
+    "vite": "^8.0.3",
+    "vite-plugin-top-level-await": "^1.6.0",
+    "vite-plugin-wasm": "^3.6.0"
+  }
+}
